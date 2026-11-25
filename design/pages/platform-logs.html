@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>platform-logs · 云途房车</title>
+<link rel="stylesheet" href="../assets/app.css"></head>
+<body><div class="app"><aside class="side" style="background:#1c3355">
+      <div class="brand"><span class="dot">平</span>云途 · 平台运营</div>
+      <div class="grp">运营总览</div><a class="item" href="dashboard.html"><svg><use href="../icons.svg#i-dashboard"/></svg>平台总览</a><div class="grp">车辆与保险</div><a class="item" href="rv-audit.html"><svg><use href="../icons.svg#i-audit"/></svg>车辆审核</a><a class="item" href="insurance.html"><svg><use href="../icons.svg#i-insurance"/></svg>保险管理</a><div class="grp">订单与风控</div><a class="item" href="orders.html"><svg><use href="../icons.svg#i-order"/></svg>订单监管</a><a class="item" href="deposits.html"><svg><use href="../icons.svg#i-deposit"/></svg>押金释放</a><a class="item" href="violations.html"><svg><use href="../icons.svg#i-violation"/></svg>违章处理</a><div class="grp">运营</div><a class="item" href="notices.html"><svg><use href="../icons.svg#i-notice"/></svg>公告管理</a><div class="grp">系统设置</div><a class="item" href="users.html"><svg><use href="../icons.svg#i-user"/></svg>用户管理</a><a class="item" href="roles.html"><svg><use href="../icons.svg#i-role"/></svg>角色权限</a><a class="item on" href="logs.html"><svg><use href="../icons.svg#i-log"/></svg>操作日志</a>
+      <div class="foot"><a class="item" href="account.html"><svg><use href="../icons.svg#i-user"/></svg>个人信息</a></div>
+    </aside>
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb">云途 / platform-logs</div>
+      <div class="row">
+        <span class="tag pri">平台</span>
+        <span class="tiny muted">admin</span>
+        <img class="avatar-sm" src="../assets/avatar-1.jpg" alt="">
+        <span class="small">演示账号</span>
+        <span class="btn link">退出</span>
+      </div>
+    </div>
+    <div class="content"><div class="card "><div class="card-head"><h3>操作日志</h3></div>
+    <div class="card-body"><div class="toolbar"><label class="tiny muted">模块</label><select class="input" style="width:220px"><option>全部</option><option>车辆审核</option><option>订单</option><option>押金</option><option>桩位</option><option>系统</option></select><label class="tiny muted">日期范围</label><input class="input" style="width:160px" value="2026-11-01"><label class="tiny muted">操作人</label><input class="input" style="width:220px" placeholder="账号"><span class="spacer"></span><button class="btn">导出</button></div></div></div>
+    <div class="card "><div class="card-head"><h3></h3></div>
+    <div class="card-body flush"><table class="tb"><thead><tr><th>时间</th><th>操作人</th><th>模块</th><th>操作</th><th>请求</th><th>IP</th><th>耗时</th></tr></thead><tbody><tr><td style="text-align:left">2026-11-01 09:21:14</td><td style="text-align:left">admin</td><td style="text-align:left">车辆审核</td><td style="text-align:left">通过 湖畔 C2 审核</td><td style="text-align:left"><span class="mono tiny">PUT /api/platform/rv-audit/26</span></td><td style="text-align:left">10.0.0.12</td><td style="text-align:left">38 ms</td></tr><tr><td style="text-align:left">2026-11-01 09:18:02</td><td style="text-align:left">store01</td><td style="text-align:left">取还车</td><td style="text-align:left">提交还车验车 YT202611070003</td><td style="text-align:left"><span class="mono tiny">POST /api/inspection</span></td><td style="text-align:left">10.0.0.31</td><td style="text-align:left">126 ms</td></tr><tr><td style="text-align:left">2026-11-01 09:05:47</td><td style="text-align:left">camp01</td><td style="text-align:left">桩位</td><td style="text-align:left">启动充电 A-07</td><td style="text-align:left"><span class="mono tiny">POST /api/pile/start</span></td><td style="text-align:left">10.0.0.44</td><td style="text-align:left">22 ms</td></tr><tr><td style="text-align:left">2026-11-01 08:58:31</td><td style="text-align:left">renter01</td><td style="text-align:left">订单</td><td style="text-align:left">创建订单 YT202611080001</td><td style="text-align:left"><span class="mono tiny">POST /api/order</span></td><td style="text-align:left">10.0.0.88</td><td style="text-align:left">94 ms</td></tr><tr><td style="text-align:left">2026-10-31 20:12:09</td><td style="text-align:left">admin</td><td style="text-align:left">押金</td><td style="text-align:left">释放押金 YT202610250002</td><td style="text-align:left"><span class="mono tiny">PUT /api/platform/deposits/12/release</span></td><td style="text-align:left">10.0.0.12</td><td style="text-align:left">57 ms</td></tr><tr><td style="text-align:left">2026-10-31 19:40:55</td><td style="text-align:left">store01</td><td style="text-align:left">驾照核验</td><td style="text-align:left">驳回 赵启 驾照</td><td style="text-align:left"><span class="mono tiny">PUT /api/store/licenses/4/audit</span></td><td style="text-align:left">10.0.0.31</td><td style="text-align:left">31 ms</td></tr></tbody></table></div></div>
+    <div class="pager"><span>共 1284 条</span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">2</span><span class="pg">3</span><span class="pg">4</span><span class="pg">5</span><span class="pg">6</span><span class="pg">›</span></div></div>
+  </div>
+</div></body></html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>renter-orders · 云途房车</title>
+<link rel="stylesheet" href="../assets/app.css"></head>
+<body>
+<div class="pnav">
+  <div class="row" style="gap:12px">
+    <span style="width:30px;height:30px;border-radius:9px;background:rgba(217,162,74,.24);color:#f0c485;display:grid;place-items:center;font-size:14px">途</span>
+    <div><b style="font-size:15px;letter-spacing:.08em">云途房车 · 旅行租赁</b>
+      <span class="tiny" style="color:rgba(238,242,249,.55);margin-left:10px">选车 · 取还车 · 营地补能</span></div>
+  </div>
+  <div class="links"><a class="" href="home.html">首页</a><a class="" href="rvs.html">找房车</a><a class="on" href="orders.html">我的订单</a><a class="" href="piles.html">营地桩位</a><a class="" href="notices.html">公告</a></div>
+  <div class="row">
+    <span class="tiny" style="color:rgba(238,242,249,.66)">租客 01</span>
+    <img class="avatar-sm" src="../assets/avatar-2.jpg" alt="" style="border:1px solid rgba(217,162,74,.5)">
+    <span class="btn link" style="color:rgba(238,242,249,.8)">退出</span>
+  </div>
+</div>
+<div class="wrap">
+  <div class="card "><div class="card-head"><h3>我的订单</h3></div>
+    <div class="card-body"><div class="toolbar"><label class="tiny muted">状态</label><select class="input" style="width:220px"><option>全部</option><option>待支付</option><option>待取车</option><option>租用中</option><option>已还车</option><option>已结算</option><option>已取消</option></select><label class="tiny muted">订单号</label><input class="input" style="width:220px" placeholder="输入订单号"><span class="spacer"></span><button class="btn pri">查询</button></div></div></div>
+  <div style="display:flex;flex-direction:column;gap:12px;margin-top:14px">
+    <div class="ocard"><div class="between"><span class="no">YT202611080001</span><span class="tag gold">租用中</span></div>
+      <div class="between" style="margin-top:8px"><div><div class="tt">云途 C6 自行式 · 浙A·8F27X</div>
+        <div class="tiny muted">2026-11-08 至 2026-11-12 · 4 天 · 杭州西溪门店</div></div>
+        <div style="text-align:right"><div class="mono b">¥8,640.00</div><div class="tiny muted">租金 3,520 + 押金 5,000</div></div></div>
+      <div class="row" style="margin-top:10px;justify-content:flex-end"><button class="btn sm">查看详情</button><button class="btn sm">营地桩位</button><button class="btn sm gold">申请还车</button></div></div>
+    <div class="ocard"><div class="between"><span class="no">YT202610250002</span><span class="tag ok">已结算</span></div>
+      <div class="between" style="margin-top:8px"><div><div class="tt">云途 T5 拖挂 · 浙A·3K91L</div>
+        <div class="tiny muted">2026-10-25 至 2026-10-28 · 3 天 · 莫干山门店</div></div>
+        <div style="text-align:right"><div class="mono b">¥4,860.00</div><div class="tiny muted">押金 3,000 已退</div></div></div>
+      <div class="row" style="margin-top:10px;justify-content:flex-end"><button class="btn sm">查看详情</button><button class="btn sm">再租一次</button></div></div>
+    <div class="ocard"><div class="between"><span class="no">YT202611200003</span><span class="tag warn">待支付</span></div>
+      <div class="between" style="margin-top:8px"><div><div class="tt">牧野 A4 轻卡 · 浙A·6T02M</div>
+        <div class="tiny muted">2026-11-20 至 2026-11-23 · 3 天 · 杭州西溪门店</div></div>
+        <div style="text-align:right"><div class="mono b">¥7,880.00</div><div class="tiny muted">30 分钟后自动释放档期</div></div></div>
+      <div class="row" style="margin-top:10px;justify-content:flex-end"><button class="btn sm">取消</button><button class="btn sm pri">去支付</button></div></div>
+  </div>
+  <div class="pager"><span>共 3 条</span><span class="pg">‹</span><span class="pg on">1</span><span class="pg">›</span></div>
+</div>
+</body></html>
